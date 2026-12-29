@@ -8,9 +8,9 @@ I build connected **AIoT hardware systems**, **full-stack web applications**, **
 
 ### What I Work On
 - **AIoT & Embedded Systems:** ESP32 / ESP32-S3, Arduino, firmware (C/C++), OTA update reliability, hardware-to-cloud device sync
-- **Full-Stack & Practical AI:** PHP (Laravel), Python, TypeScript/React, REST APIs, local LLM & NLP workflow tools
+- **Full-Stack & Practical AI:** PHP (Laravel), Python, Java, JavaScript, SQL, REST APIs, local LLM & NLP workflow tools
 - **Quality & Security Engineering:** Software testing (SDLC/STLC), Kali Linux (web recon & security audits), system design
-- **Exploring:** Rust
+- **Currently Exploring:** Rust
 
 ### Experience Snapshot
 - **Software Engineer (AIoT) · Full-time** — *Shunno International Limited* *(Jun 2026 – Present)*
